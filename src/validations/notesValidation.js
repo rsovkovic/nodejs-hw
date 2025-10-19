@@ -4,7 +4,7 @@ import { TAGS } from '../constants/tags.js';
 
 export const getAllNotesSchema = {
   [Segments.QUERY]: Joi.object({
-    page: Joi.number().integer().min(1).max(65).default(1),
+    page: Joi.number().integer().min(1).default(1),
     tag: Joi.string()
       .valid(...TAGS)
       .optional(),
